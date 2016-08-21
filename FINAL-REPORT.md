@@ -2,6 +2,8 @@
 This document is meat to be the final report for Google Summer of Code 2016. This report is the reference for people who wants to undrstand and impliment Geotools as a serive via ZOO-Project. This document contains all the tutorials and explanations about the work which we carried out as well as this document will explain about some examples. 
 
 #Background#
- 
+This project mainly focus on enhancing the capabilities of ZOO-Project by providing JGrasstools functions as services. Secondly, focus on implementing web-based platform for conversion of data from Geopaparazzi and provide data as WFS for furthe use.
+ZOO-Project supports several common programming languages in order to connect to varies libraries, models and the Java bindings have not been tested in advanced configurations. On the other hand JGrasstools has been deployed for many desktop GIS and toolkits and it has been not used for web services. Other side is Geopaparazzi is a standalone mobile app for field data collection. It enables user to collect georeferenced field data. After collect the data, we need to convert them for further use by using desktop GIS applications. We should copy the data to computer and manually convert them by using GIS application. For the conversion we need to use applications like STAGE. Then we can use the data for further analysis.
+By providing JGrasstools as a service through ZOO-Project,  capabilities of ZOO-Project will be increased, specially capabilities of Java in ZOO-Project will be exposed. As a sample service from this, we develop a service to convert data which collected by using Geopaparazzi. Then, it can be done anywhere and it can be done by anybody without GIS knowledge. 
 
 
