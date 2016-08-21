@@ -17,7 +17,26 @@ Basically, this has been developed in the local machine and codes and been pushe
 ```
 https://github.com/niroshansb/GSoC2016/commits/master
 ```
-All the codes, files and tutorials are available on this repository ** https://github.com/niroshansb/GSoC2016 **. Therefore, it can be used as demo of the geotools services. 
+All the codes, files and tutorials are available on this repository ** https://github.com/niroshansb/GSoC2016 **. Therefore, it can be used as demo application of the geotools services. 
 
 #Examples and Results#
+To explain the use of geotools as service, we have developed a service to demostrate basic vector analysis tool whcih is similar to basic ogr service in the ZOO-Project. It has several fucntions, those are listed below;
+* Buffer 
+* Union 
+* Intersection 
+* Convex hull
+* Simplify 
+* Boundary 
+* Etc...
+
+The screenshots of the results are shown in the Result Page
+
+#Conclusion# 
+As I feel we have accomplished the mail goal of our work. Because the project has been demonstrated and documented the methods to deploy WPS using Geotools as the geoprocessing engine. With that we can impliment any type of geospatial manipulation and analysisi tool easily. As well as we can deploy the functions of JGrasstools by reffereing to its classes. 
+
+
+#what's left to do#
+I would like to say sucessfully provide geotools as service. Through that we can deploy any kind of tool with Java support. We have tested its capabilities. Now we can develop a service for convertion of Geopaparazzi data to shapefiles.
+
+ 
    
