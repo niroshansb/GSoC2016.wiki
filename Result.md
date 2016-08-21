@@ -1,4 +1,4 @@
-#Results# 
+#Results 
 
 In the first stage of this work we have run the services by using terminal. More information can be found in the following link
 ```
