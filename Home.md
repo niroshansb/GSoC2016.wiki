@@ -12,4 +12,12 @@ By providing JGrasstools as a service through ZOO-Project,  capabilities of ZOO-
 #Implimentation#
 
 ZOO-Project has many different capabilities and we didn't notice it has been tested in advanced java configurations. On the other hand, JGrasstools has been utilized for many standalone desktop applications and tools such as STAGE, uDig, etc. Therefore, through the GSoC 2016 we have started to integrate them and provide functions of JGrasstools as WPS. After start the development, we have realized by implimenting Geotools as a web service we can provide more advanced geospatial functions as web servicesand we can derive JGrasstools as well. 
+Finally we have successfully intgrate Geotools with ZOO-Project and provide Geotools functions as web service. The installation guidlines and instructions are available this URL = [Installation](https://github.com/niroshansb/GSoC2016/tree/master/GeotoolsInZOOProject). We can provide java based web services for the manipulation of geospatial data. We demostrate the usage of Geotools as a web service for basic vector manipulation. You can impliment it by refferent the following URL [Basic vector service](https://github.com/niroshansb/GSoC2016/tree/master/examples). Installation and implimentation have been explained very simply step by step. Anybody can deploy it by reffereing those tutorials. 
+Basically, this has been developed in the local machine and codes and been pushed after testing them,You can see all my commits on this link:
+```
+https://github.com/niroshansb/GSoC2016/commits/master
+```
+All the codes, files and tutorials are available on this repository ** https://github.com/niroshansb/GSoC2016 **. Therefore, it can be used as demo of the geotools services. 
+
+#Examples and Results#
    
