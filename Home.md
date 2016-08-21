@@ -29,7 +29,7 @@ To explain the use of geotools as service, we have developed a service to demost
 * Boundary 
 * Etc...
 
-The screenshots of the results are shown in the Result Page
+The screenshots of the results are shown in the [Result Page](https://github.com/niroshansb/GSoC2016/wiki/Result)
 
 #Conclusion# 
 As I feel we have accomplished the mail goal of our work. Because the project has been demonstrated and documented the methods to deploy WPS using Geotools as the geoprocessing engine. With that we can impliment any type of geospatial manipulation and analysisi tool easily. As well as we can deploy the functions of JGrasstools by reffereing to its classes. 
