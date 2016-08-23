@@ -2,16 +2,24 @@
 
 ----------------------
 # Introduction #
-This document is meat to be the final report for Google Summer of Code 2016. This report is the reference for people who wants to understand and implement Geotools as a service via ZOO-Project. This document contains all the tutorials and explanations about the work which we carried out as well as this document will explain with some examples. 
+This document is meant to be the final report for Google Summer of Code 2016. This report is the reference for people who wants to understand and implement Geotools as a service via ZOO-Project. This document contains every tutorials, explanations  and explanations related the work which we carried out during the summer.
+
+Author	  : Niroshan Sanjaya
+Mentor #1 : Gérald Fenoy
+Mentor #2 : Andre Antonello 
+
 
 #Background#
-This project mainly focus on enhancing the capabilities of ZOO-Project by providing JGrasstools functions as services. Secondly, focus on implementing web-based platform for conversion of data from Geopaparazzi and provide data as WFS for furthe use.
-ZOO-Project supports several common programming languages in order to connect to varies libraries, models and the Java bindings have not been tested in advanced configurations. On the other hand JGrasstools has been deployed for many desktop GIS and toolkits and it has been not used for web services. Other side is Geopaparazzi is a standalone mobile app for field data collection. It enables user to collect georeferenced field data. After collect the data, we need to convert them for further use by using desktop GIS applications. We should copy the data to computer and manually convert them by using GIS application. For the conversion we need to use applications like STAGE. Then we can use the data for further analysis.
-By providing JGrasstools as a service through ZOO-Project,  capabilities of ZOO-Project will be increased, specially capabilities of Java in ZOO-Project will be exposed. As a demonstration, we develop a service to convert data which collected by using Geopaparazzi. Then, it can be converted form anywhere and it can be done by anybody without GIS knowledge. 
+
+This project mainly focus on enhancing the capabilities of the ZOO-Project WPS server by providing the JGrasstools functions as WPS Services. The project also focus on implementing a web-based platform to convert and publish the data available from the Geopaparazzi software as Web Feature Service (WFS) for further use.
+Geopaparazzi is a standalone mobile app for field data collection. It enables user to easily collect georeferenced field data. After collecting the data, it often needs to be manually copied and converted for further use inside desktop GIS applications. Such conversion usually happens using applications like STAGE which is availble in GeoPaparazzi.
+ZOO-Project supports several common programming languages and is able to connect to various existing libraries and models, but its Java bindings were not heavily tested in advanced configurations before this work. The deployment and use of the JGrasstools as Web Services also needed to be designed, implemented and tested.
+Exposing JGrasstools as WPS through ZOO-Project thus benefits to both software. Data conversion  can now somehow be automated and simplified  in Geopaprazzi, and capabilities of ZOO-Project are increasing, espcially regarding the completness and robustness of its Java langage support.
+The implementation of such ZOO Java Service is explained in this document and the first results are presented. The ability to process Geopaparazzi data on the Internet is already a usefull achievement as it allow users without GIS knowledge to use this tool in a simple way and form anywhere .
 
 #Implementation#
 
-ZOO-Project has many different capabilities and we didn't notice it has been tested in advanced java configurations. On the other hand, JGrasstools has been utilised for many standalone desktop applications and tools such as STAGE, uDig, etc. Therefore, through the GSoC 2016 we have started to integrate them and provide functions of JGrasstools as WPS. After start the development, we have realized by implementing Geotools as a web service we can provide more advanced geospatial functions as web services and we can derive JGrasstools as well. 
+ZOO-Project has many different capabilities and we didn't notice it has been tested in advanced Java configurations. On the other hand, JGrasstools has been utilised for many standalone desktop applications and tools such as STAGE, uDig, etc. Therefore, through the GSoC 2016 we have started to integrate them and provide functions of JGrasstools as WPS. After start the development, we have realized by implementing Geotools as a web service we can provide more advanced geospatial functions as web services and we can derive JGrasstools as well. 
 Finally we have successfully intgrate Geotools with ZOO-Project and provide Geotools functions as web service. The installation guidlines and instructions are available this URL = [Installation](https://github.com/niroshansb/GSoC2016/tree/master/GeotoolsInZOOProject). We can provide java based web services for the manipulation of geospatial data. We demostrate the usage of Geotools as a web service for basic vector manipulation. You can implement it by referring the following URL [Basic vector service](https://github.com/niroshansb/GSoC2016/tree/master/examples). Installation and implementation have been explained very simply step by step. Anybody can deploy it by referring those tutorials. 
 Basically, this has been developed in the local machine and codes and been pushed after testing them,You can see all my commits on this link:
 ```
