@@ -58,7 +58,7 @@ https://github.com/niroshansb/GSoC2016/wiki/Result
 #Conclusion 
 The main goal of our work has been accomplished. The project has led to the implementation , demonstration and documentation of innovative methods to use Geotools and  JGrasstools  as a WPS geoprocessing engine. It allows to implement any type of geospatial manipulation and analysis tools easily.
 
-This Project evolve  to increase the capabilities of ZOO-Project and it expose the new area of functionalities in the ZOO-Project. Geotools and JGRASStools are limited to desktop applications, it has been extended to web based applications through this project. It helps to increase the options and usage of other applications such as Geopaparazzi as well. This project able to integrate different aspects of projects together. That added extra value for this project and it helps for Open Source Software development.
+This Project evolve  to increase the capabilities of ZOO-Project and it expose the new area of functionalities in the ZOO-Project. Geotools and JGRASStools were limited to desktop applications, it has been extended to web based applications through this project. It helps to increase the options and usage of other applications such as Geopaparazzi as well. This project able to integrate different aspects of projects together. That added extra value for this project and it helps for Open Source Software development.
 
 #what's left to do#
 I would like to say successfully provide geotools as service. Through that we can deploy any kind of tool with Java support. We have tested its capabilities. Now we can develop a service for conversion of Geopaparazzi data to shapefiles.
