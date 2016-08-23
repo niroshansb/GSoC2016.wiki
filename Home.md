@@ -55,7 +55,7 @@ The screenshots of the results are shown at the following URL :
 
 https://github.com/niroshansb/GSoC2016/wiki/Result
 
-#Conclusion# 
+#Conclusion 
 The main goal of our work has been accomplished. The project has led to the implementation , demonstration and documentation of innovative methods to use Geotools and  JGrasstools  as a WPS geoprocessing engine. It allows to implement any type of geospatial manipulation and analysis tools easily.
 
 
