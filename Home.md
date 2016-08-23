@@ -39,7 +39,7 @@ https://github.com/niroshansb/GSoC2016/commits/master
 
 All the codes, files and tutorials are available on this Github repository:
 
-https://github.com/niroshansb/GSoC2016 
+https://github.com/niroshansb/GSoC2016/ 
 
 #Examples and Results#
 In order to explain the use of geotools as service, we have developed a service to demonstrate basic vector analysis tool which is similar to the basic ogr service available in the ZOO-Project. It has several functions which are listed below;
