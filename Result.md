@@ -16,7 +16,7 @@ We can select the feature which we want to process, then we can click on the fun
 For Buffer, First select the feature as shown in the below figure 
 ![](https://raw.githubusercontent.com/wiki/niroshansb/GSoC2016/image/buffer1.png) 
 
-Then you can run click on the Buffer button to run the process. After finish the process the results will be display as in the figure
+Then you can click on the Buffer button to run the process. After finish the process the results will be display as in the figure
 ![](https://raw.githubusercontent.com/wiki/niroshansb/GSoC2016/image/buffer2.png)
 
 After that you can run another process, In this case we are going to union the buffer results with another feature. For that you need to click on the second feature 
