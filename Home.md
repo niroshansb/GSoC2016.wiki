@@ -56,7 +56,8 @@ The screenshots of the results are shown at the following URL :
 https://github.com/niroshansb/GSoC2016/wiki/Result
 
 #Conclusion# 
-As I feel we have accomplished the main goal of our work. Because the project has been demonstrated and documented the methods to deploy WPS using Geotools as the geoprocessing engine. With that we can implement any type of geospatial manipulation and analysis tool easily. As well as we can deploy the functions of JGrasstools by referring to its classes. 
+The main goal of our work has been accomplished. The project has led to the implementation , demonstration and documentation of innovative methods to use Geotools and  JGrasstools  as a WPS geoprocessing engine. It allows to implement any type of geospatial manipulation and analysis tools easily.
+
 
 
 #what's left to do#
